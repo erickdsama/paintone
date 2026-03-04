@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "293054598214",
+    "project_id": "paintone-b38bf",
+    "storage_bucket": "paintone-b38bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293054598214:android:30c8adfef5b1e1d5c30e47",
+        "android_client_info": {
+          "package_name": "com.novaminds.paintone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAR-GAyF-yLSU_6SQHlRJn4hzxpKJ_exc4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
